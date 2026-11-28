@@ -72,6 +72,11 @@ sections:
         url: 'https://x-one.cinema21.co.id/WebServices/TrafficIntegration?k=2345435&m=schedule&v=2&t=BLPEWAL_1'
         icon: favicon
         statusCheck: true
+      - title: Rollout Cinead Player
+        description: Rollout Cinead Lama ke X-One
+        url: 'https://docs.google.com/document/d/1GrhJwoM9knd184K30kRFtPL6jZLhANkfCfHb-rSzcks/edit?usp=sharing'
+        icon: favicon
+        statusCheck: true
       
   - name: Monitoring DS3
     icon: fas fa-tv
