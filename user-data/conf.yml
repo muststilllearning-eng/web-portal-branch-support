@@ -72,11 +72,7 @@ sections:
         url: 'https://x-one.cinema21.co.id/WebServices/TrafficIntegration?k=2345435&m=schedule&v=2&t=BLPEWAL_1'
         icon: favicon
         statusCheck: true
-      - title: Rollout Cinead Player
-        description: Rollout Cinead Lama ke X-One
-        url: 'https://docs.google.com/document/d/1GrhJwoM9knd184K30kRFtPL6jZLhANkfCfHb-rSzcks/edit?usp=sharing'
-        icon: favicon
-        statusCheck: true
+      
       
   - name: Monitoring DS3
     icon: fas fa-tv
@@ -127,11 +123,17 @@ sections:
   - name: Software & Tutorial
     icon: fas fa-book
     items:
-      - title: Software & Doc
+      - title: Software & Doc (Notion)
         description: Software & Doc Pendukung
         url: 'https://app.notion.com/p/branch-support/FILE-IT-BRANCH-SUPPORT-29914bc33ce8803fa8dcdc86402ecd60?source=copy_link'
         icon: favicon
         statusCheck: true
+      - title: Rollout Cinead Player
+        description: Rollout Cinead Lama ke X-One
+        url: 'https://docs.google.com/document/d/1GrhJwoM9knd184K30kRFtPL6jZLhANkfCfHb-rSzcks/edit?usp=sharing'
+        icon: favicon
+        statusCheck: true
+        
   - name: Spreadsheet
     icon: fas fa-file-excel
     items:
