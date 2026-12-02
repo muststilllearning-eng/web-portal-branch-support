@@ -128,8 +128,8 @@ sections:
         url: 'https://app.notion.com/p/branch-support/FILE-IT-BRANCH-SUPPORT-29914bc33ce8803fa8dcdc86402ecd60?source=copy_link'
         icon: favicon
         statusCheck: true
-      - title: Rollout Cinead Player
-        description: Rollout Cinead Lama ke X-One
+      - title: Rollout Cinead 
+        description: Rollout Cinead After Install OS
         url: 'https://docs.google.com/document/d/1GrhJwoM9knd184K30kRFtPL6jZLhANkfCfHb-rSzcks/edit?usp=sharing'
         icon: favicon
         statusCheck: true
